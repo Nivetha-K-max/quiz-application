@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "question": "Which HTML5 element is used to specify the main heading of a page?",
+    "options": ["<header>", "<h1>", "<title>", "<heading>"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 1
+  },
+  {
+    "id": 2,
+    "question": "What does the 'async' attribute do in a script tag?",
+    "options": ["Loads script synchronously", "Loads script asynchronously without blocking HTML parsing", "Delays script execution", "Encrypts the script"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 1
+  },
+  {
+    "id": 3,
+    "question": "Which CSS property is used to create a shadow effect around a box?",
+    "options": ["text-shadow", "box-shadow", "shadow-effect", "element-shadow"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 1
+  },
+  {
+    "id": 4,
+    "question": "What does 'flex' do in CSS flexbox?",
+    "options": ["Creates a flexible container", "Shorthand for flex-grow, flex-shrink, flex-basis", "Makes text bold", "Applies gradient color"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 1
+  },
+  {
+    "id": 5,
+    "question": "Which SQL command is used to retrieve data from a database?",
+    "options": ["FETCH", "SELECT", "GET", "RETRIEVE"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 1
+  },
+  {
+    "id": 6,
+    "question": "What does 'JOIN' do in SQL?",
+    "options": ["Combines rows from two tables", "Sorts data", "Deletes data", "Updates data"],
+    "correctAnswer": "A",
+    "topic": "SQL",
+    "pageNumber": 1
+  },
+  {
+    "id": 7,
+    "question": "What is the correct way to declare a function in JavaScript?",
+    "options": ["function myFunc() {}", "def myFunc() {}", "func myFunc() {}", "define myFunc() {}"],
+    "correctAnswer": "A",
+    "topic": "JavaScript",
+    "pageNumber": 1
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is NOT a primitive data type in JavaScript?",
+    "options": ["string", "number", "object", "boolean"],
+    "correctAnswer": "C",
+    "topic": "JavaScript",
+    "pageNumber": 1
+  },
+  {
+    "id": 9,
+    "question": "What is the main purpose of React hooks?",
+    "options": ["Add state and lifecycle features to functional components", "Create class components", "Fetch data from APIs", "Style components"],
+    "correctAnswer": "A",
+    "topic": "React",
+    "pageNumber": 1
+  },
+  {
+    "id": 10,
+    "question": "What is encapsulation in OOP?",
+    "options": ["Wrapping data and methods in a single unit", "Inheriting from parent classes", "Using multiple inheritance", "Creating abstract methods"],
+    "correctAnswer": "A",
+    "topic": "OOP",
+    "pageNumber": 1
+  },
+  {
+    "id": 11,
+    "question": "Which semantic HTML5 tag should replace <div> for page headers?",
+    "options": ["<head>", "<header>", "<section>", "<nav>"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 2
+  },
+  {
+    "id": 12,
+    "question": "What is the CSS Grid property used to define columns?",
+    "options": ["grid-columns", "grid-template-columns", "column-grid", "grid-cols"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 2
+  },
+  {
+    "id": 13,
+    "question": "Which SQL keyword is used to sort results in ascending order?",
+    "options": ["SORT", "ORDER BY ASC", "ARRANGE", "SORT ASC"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 2
+  },
+  {
+    "id": 14,
+    "question": "What does 'const' mean in JavaScript?",
+    "options": ["Constant variable that cannot be reassigned", "Constructor", "Container", "Continue"],
+    "correctAnswer": "A",
+    "topic": "JavaScript",
+    "pageNumber": 2
+  },
+  {
+    "id": 15,
+    "question": "What is the difference between 'map()' and 'filter()' in JavaScript?",
+    "options": ["map transforms elements, filter selects elements", "They do the same thing", "filter transforms, map selects", "map is faster than filter"],
+    "correctAnswer": "A",
+    "topic": "JavaScript",
+    "pageNumber": 2
+  },
+  {
+    "id": 16,
+    "question": "Which React hook is used to manage component state?",
+    "options": ["useEffect", "useState", "useContext", "useReducer"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 2
+  },
+  {
+    "id": 17,
+    "question": "What is polymorphism in OOP?",
+    "options": ["One object having multiple forms", "Creating multiple classes", "Using global variables", "Declaring multiple functions"],
+    "correctAnswer": "A",
+    "topic": "OOP",
+    "pageNumber": 2
+  },
+  {
+    "id": 18,
+    "question": "What is inheritance in Java?",
+    "options": ["A mechanism to acquire properties of parent class", "Creating instances of objects", "Declaring global variables", "Using static methods"],
+    "correctAnswer": "A",
+    "topic": "Java",
+    "pageNumber": 2
+  },
+  {
+    "id": 19,
+    "question": "Which keyword is used to create a class in Java?",
+    "options": ["class", "object", "instance", "template"],
+    "correctAnswer": "A",
+    "topic": "Java",
+    "pageNumber": 2
+  },
+  {
+    "id": 20,
+    "question": "What is abstraction in OOP?",
+    "options": ["Hiding implementation details and showing functionality", "Creating abstract art", "Using abstract keywords only", "Removing variables from code"],
+    "correctAnswer": "A",
+    "topic": "OOP",
+    "pageNumber": 2
+  },
+  {
+    "id": 21,
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 3
+  },
+  {
+    "id": 22,
+    "question": "What is the CSS 'position' property used for?",
+    "options": ["Position text", "Control how elements are positioned", "Set background colors", "Define font sizes"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 3
+  },
+  {
+    "id": 23,
+    "question": "What does 'WHERE' clause do in SQL?",
+    "options": ["Specifies location", "Filters records based on conditions", "Sorts data", "Groups data"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 3
+  },
+  {
+    "id": 24,
+    "question": "What are arrow functions in JavaScript?",
+    "options": ["Functions using => syntax with implicit return", "Functions that point to objects", "Functions for directional operations", "Functions with regular syntax"],
+    "correctAnswer": "A",
+    "topic": "JavaScript",
+    "pageNumber": 3
+  },
+  {
+    "id": 25,
+    "question": "What is the purpose of 'useEffect' hook in React?",
+    "options": ["Manage component side effects", "Create component state", "Handle routing", "Style components"],
+    "correctAnswer": "A",
+    "topic": "React",
+    "pageNumber": 3
+  },
+  {
+    "id": 26,
+    "question": "What is the 'this' keyword in JavaScript?",
+    "options": ["A reference to the current object context", "A loop keyword", "A conditional keyword", "A declaration keyword"],
+    "correctAnswer": "A",
+    "topic": "JavaScript",
+    "pageNumber": 3
+  },
+  {
+    "id": 27,
+    "question": "What is an interface in OOP?",
+    "options": ["A contract defining methods without implementation", "A way to display data", "A communication tool", "A styling mechanism"],
+    "correctAnswer": "A",
+    "topic": "OOP",
+    "pageNumber": 3
+  },
+  {
+    "id": 28,
+    "question": "What is a constructor in Java?",
+    "options": ["A special method to initialize objects", "A method to construct functions", "A keyword for creating variables", "A type of loop"],
+    "correctAnswer": "A",
+    "topic": "Java",
+    "pageNumber": 3
+  },
+  {
+    "id": 29,
+    "question": "What does 'static' keyword mean in Java?",
+    "options": ["Belongs to class not instance", "Unchangeable variable", "Forces compilation", "Creates immutable objects"],
+    "correctAnswer": "A",
+    "topic": "Java",
+    "pageNumber": 3
+  },
+  {
+    "id": 30,
+    "question": "What is a virtual method in OOP?",
+    "options": ["Method that can be overridden by subclasses", "Method existing only in memory", "Method for virtual machines", "Method that doesn't exist"],
+    "correctAnswer": "A",
+    "topic": "OOP",
+    "pageNumber": 3
+  },
+  {
+    "id": 31,
+    "question": "Which attribute specifies the alternate text for an image in HTML?",
+    "options": ["title", "alt", "desc", "name"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 4
+  },
+  {
+    "id": 32,
+    "question": "What does 'z-index' control in CSS?",
+    "options": ["Font size", "Stacking order of elements", "Horizontal alignment", "Vertical alignment"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 4
+  },
+  {
+    "id": 33,
+    "question": "What is a PRIMARY KEY in SQL?",
+    "options": ["A field that uniquely identifies each record", "The main encryption key", "A keyword for searching", "A column header"],
+    "correctAnswer": "A",
+    "topic": "SQL",
+    "pageNumber": 4
+  },
+  {
+    "id": 34,
+    "question": "What does 'closure' mean in JavaScript?",
+    "options": ["End of a function", "Function with access to variables from outer scope", "Closing parenthesis", "Program termination"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 4
+  },
+  {
+    "id": 35,
+    "question": "What is 'state' in React?",
+    "options": ["Country of origin", "Data that changes and triggers re-renders", "Static information", "Component location"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 4
+  },
+  {
+    "id": 36,
+    "question": "What does 'spread operator' (...) do in JavaScript?",
+    "options": ["Spreads butter on toast", "Expands iterables into individual elements", "Comments out code", "Creates loops"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 4
+  },
+  {
+    "id": 37,
+    "question": "What is data abstraction?",
+    "options": ["Abstract data removal", "Exposing essential features while hiding details", "Creating fake data", "Deleting unnecessary data"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 4
+  },
+  {
+    "id": 38,
+    "question": "What are access modifiers in Java?",
+    "options": ["Keywords for modifying Java version", "Keywords that control visibility of class members", "Methods for accessing data", "Modifiers for file systems"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 4
+  },
+  {
+    "id": 39,
+    "question": "What does 'final' keyword do in Java?",
+    "options": ["Marks something complete", "Prevents modification of class/method/variable", "Ends a program", "Finalizes memory allocation"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 4
+  },
+  {
+    "id": 40,
+    "question": "What is method overloading in OOP?",
+    "options": ["Too many methods in a class", "Multiple methods with same name but different parameters", "Loading methods multiple times", "Extending method functionality"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 4
+  },
+  {
+    "id": 41,
+    "question": "What is the HTML5 <meta> tag used for?",
+    "options": ["Define metadata about document", "Create metadata", "Link external files", "Display metadata"],
+    "correctAnswer": "A",
+    "topic": "HTML",
+    "pageNumber": 5
+  },
+  {
+    "id": 42,
+    "question": "Which CSS property makes text bold?",
+    "options": ["text-weight", "font-weight", "bold", "style-bold"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 5
+  },
+  {
+    "id": 43,
+    "question": "What does FOREIGN KEY do in SQL?",
+    "options": ["Links two tables together", "Restricts database access", "Encrypts data", "Backups database"],
+    "correctAnswer": "A",
+    "topic": "SQL",
+    "pageNumber": 5
+  },
+  {
+    "id": 44,
+    "question": "What is 'hoisting' in JavaScript?",
+    "options": ["Lifting objects", "Moving declarations to top of scope", "Function lifting", "Variable elevation"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 5
+  },
+  {
+    "id": 45,
+    "question": "What is 'props' in React?",
+    "options": ["Property objects passed to components", "Program properties", "Programming properties", "Default properties"],
+    "correctAnswer": "A",
+    "topic": "React",
+    "pageNumber": 5
+  },
+  {
+    "id": 46,
+    "question": "What does 'destructuring' do in JavaScript?",
+    "options": ["Destroys data", "Unpacks values from arrays/objects into distinct variables", "Breaks code", "Removes variables"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 5
+  },
+  {
+    "id": 47,
+    "question": "What is a base class in OOP?",
+    "options": ["A military base", "Parent class from which others inherit", "Basic class definition", "Class at beginning of code"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 5
+  },
+  {
+    "id": 48,
+    "question": "What are generics in Java?",
+    "options": ["Common things", "Type parameters for classes/methods to work with different types", "Generic programming", "General code"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 5
+  },
+  {
+    "id": 49,
+    "question": "What does 'synchronized' keyword do in Java?",
+    "options": ["Syncs data", "Provides thread safety by locking", "Synchronizes files", "Aligns code"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 5
+  },
+  {
+    "id": 50,
+    "question": "What is composition in OOP?",
+    "options": ["Writing code", "Has-a relationship where classes contain instances of other classes", "Creating compositions", "Musical compositions"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 5
+  },
+  {
+    "id": 51,
+    "question": "What is the HTML5 <canvas> element used for?",
+    "options": ["Display text", "Draw graphics via JavaScript", "Create paintings", "Store images"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 6
+  },
+  {
+    "id": 52,
+    "question": "What is 'margin' in CSS?",
+    "options": ["Space inside element", "Space outside element", "Element size", "Element color"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 6
+  },
+  {
+    "id": 53,
+    "question": "What does 'GROUP BY' do in SQL?",
+    "options": ["Groups tables", "Groups rows sharing common values", "Sorts groups", "Creates groups"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 6
+  },
+  {
+    "id": 54,
+    "question": "What is 'callback' in JavaScript?",
+    "options": ["Returning a call", "Function passed as argument to another function", "Calling back home", "Reversing calls"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 6
+  },
+  {
+    "id": 55,
+    "question": "What is 'virtual DOM' in React?",
+    "options": ["Not real DOM", "In-memory JavaScript representation of actual DOM", "Virtual reality DOM", "Invisible DOM"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 6
+  },
+  {
+    "id": 56,
+    "question": "What is a Promise in JavaScript?",
+    "options": ["Promise of money", "Object representing async operation outcome", "Guaranteed result", "Function promise"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 6
+  },
+  {
+    "id": 57,
+    "question": "What is method overriding in OOP?",
+    "options": ["Ignoring methods", "Subclass providing specific implementation of parent method", "Changing method order", "Removing method"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 6
+  },
+  {
+    "id": 58,
+    "question": "What is an exception in Java?",
+    "options": ["Exception to rules", "Event disrupting normal execution", "Excluded code", "Extra code"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 6
+  },
+  {
+    "id": 59,
+    "question": "What does 'super' keyword do in Java?",
+    "options": ["Superhero", "References parent class", "Super method", "Superior class"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 6
+  },
+  {
+    "id": 60,
+    "question": "What is polymorphic method resolution?",
+    "options": ["Resolving polymorphism", "Determining which method to call at runtime", "Method solving", "Resolving conflicts"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 6
+  },
+  {
+    "id": 61,
+    "question": "What is the <form> element used for in HTML?",
+    "options": ["Display forms", "Collect user input", "Format text", "Create forms"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 7
+  },
+  {
+    "id": 62,
+    "question": "What does 'padding' in CSS do?",
+    "options": ["Pads furniture", "Space inside element", "Space outside", "Element width"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 7
+  },
+  {
+    "id": 63,
+    "question": "What is an INNER JOIN in SQL?",
+    "options": ["Join from inside", "Returns rows with matching values in both tables", "Inside joining", "Internal join"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 7
+  },
+  {
+    "id": 64,
+    "question": "What is 'async/await' in JavaScript?",
+    "options": ["Asynchronous waiting", "Syntax for handling async operations cleaner than promises", "Waiting asynchronously", "Async function waiting"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 7
+  },
+  {
+    "id": 65,
+    "question": "What is a 'component' in React?",
+    "options": ["Part of something", "Reusable piece of UI", "Computer part", "Code component"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 7
+  },
+  {
+    "id": 66,
+    "question": "What does 'setTimeout' do in JavaScript?",
+    "options": ["Sets time", "Executes function after specified delay", "Timeout timer", "Sets system time"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 7
+  },
+  {
+    "id": 67,
+    "question": "What is an abstract class in OOP?",
+    "options": ["Abstract idea", "Class that cannot be instantiated, serves as base for others", "Class with abstract methods", "Class without purpose"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 7
+  },
+  {
+    "id": 68,
+    "question": "What is a package in Java?",
+    "options": ["Delivery package", "Namespace for organizing classes", "Package code", "Compressed package"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 7
+  },
+  {
+    "id": 69,
+    "question": "What is the 'instanceof' operator in Java?",
+    "options": ["Instance of creation", "Checks if object is instance of class", "Creates instance", "Checks instance"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 7
+  },
+  {
+    "id": 70,
+    "question": "What is coupling in OOP?",
+    "options": ["Coupling two things", "Degree of dependency between classes", "Linking code", "Combining functionality"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 7
+  },
+  {
+    "id": 71,
+    "question": "What is semantic HTML?",
+    "options": ["HTML with meaning", "HTML that clearly describes content meaning", "Symbolic HTML", "Symbol-based HTML"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 8
+  },
+  {
+    "id": 72,
+    "question": "What is media query in CSS used for?",
+    "options": ["Query media files", "Apply styles based on device characteristics", "Media styling", "Query styling"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 8
+  },
+  {
+    "id": 73,
+    "question": "What is normalization in SQL?",
+    "options": ["Making normal", "Process of organizing data to reduce redundancy", "Normalizing data", "Making standard"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 8
+  },
+  {
+    "id": 74,
+    "question": "What is event handling in JavaScript?",
+    "options": ["Handling events", "Responding to user interactions", "Management of events", "Event organization"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 8
+  },
+  {
+    "id": 75,
+    "question": "What is 'conditional rendering' in React?",
+    "options": ["Rendering conditions", "Rendering components based on conditions", "Conditional display", "Condition checking"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 8
+  },
+  {
+    "id": 76,
+    "question": "What is 'DOM' in JavaScript?",
+    "options": ["Department of Management", "Document Object Model - interface for web pages", "Dominant Object Model", "Dynamic Object Model"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 8
+  },
+  {
+    "id": 77,
+    "question": "What is cohesion in OOP?",
+    "options": ["Sticking together", "Degree to which class methods relate to each other", "Code relating", "Relating functionality"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 8
+  },
+  {
+    "id": 78,
+    "question": "What is a thread in Java?",
+    "options": ["Sewing thread", "Unit of execution in a process", "Sequential execution", "Processing unit"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 8
+  },
+  {
+    "id": 79,
+    "question": "What does 'new' keyword do in Java?",
+    "options": ["Makes something new", "Allocates memory and creates object instance", "Creates newness", "Declares new variables"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 8
+  },
+  {
+    "id": 80,
+    "question": "What is a design pattern in OOP?",
+    "options": ["Pattern designing", "Reusable solution to common problems", "Designing patterns", "Pattern templates"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 8
+  },
+  {
+    "id": 81,
+    "question": "What is the difference between <div> and <span>?",
+    "options": ["Different meanings", "<div> is block, <span> is inline", "<span> is block, <div> is inline", "No difference"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 9
+  },
+  {
+    "id": 82,
+    "question": "What is 'specificity' in CSS?",
+    "options": ["Being specific", "How specifically a selector targets elements", "Selector specification", "Specific styling"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 9
+  },
+  {
+    "id": 83,
+    "question": "What is the difference between UNION and UNION ALL in SQL?",
+    "options": ["UNION is better", "UNION removes duplicates, UNION ALL keeps duplicates", "UNION ALL removes duplicates", "No difference"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 9
+  },
+  {
+    "id": 84,
+    "question": "What is 'scope' in JavaScript?",
+    "options": ["Telescope scope", "Area where variable can be accessed", "Variable area", "Access range"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 9
+  },
+  {
+    "id": 85,
+    "question": "What does 'key' prop do in React lists?",
+    "options": ["Unlock keys", "Helps identify which items have changed", "List ordering", "Item identification number"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 9
+  },
+  {
+    "id": 86,
+    "question": "What is 'event delegation' in JavaScript?",
+    "options": ["Delegating events", "Handling events at parent level instead of each child", "Delegating to events", "Event handling method"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 9
+  },
+  {
+    "id": 87,
+    "question": "What is the Liskov Substitution Principle in OOP?",
+    "options": ["Listed substitution", "Subclass instances can replace parent class instances", "Substituting lists", "Listing substitutes"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 9
+  },
+  {
+    "id": 88,
+    "question": "What is the purpose of 'try-catch' in Java?",
+    "options": ["Try and catch fish", "Handle exceptions gracefully", "Catching errors", "Trying exceptions"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 9
+  },
+  {
+    "id": 89,
+    "question": "What is a 'heap' in Java memory?",
+    "options": ["Pile of objects", "Memory area where objects are allocated", "Memory pile", "Object storage"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 9
+  },
+  {
+    "id": 90,
+    "question": "What is the Dependency Inversion Principle in OOP?",
+    "options": ["Inverting dependency", "Depend on abstractions not concrete implementations", "Dependency reversal", "Reversing dependencies"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 9
+  },
+  {
+    "id": 91,
+    "question": "What is data-binding in HTML forms?",
+    "options": ["Binding data", "Linking form fields to model data", "Data linking", "Form linking"],
+    "correctAnswer": "B",
+    "topic": "HTML",
+    "pageNumber": 10
+  },
+  {
+    "id": 92,
+    "question": "What is 'transform' property in CSS?",
+    "options": ["Transform data", "Modifies element appearance (rotate, scale, translate)", "Transforming appearance", "Changing elements"],
+    "correctAnswer": "B",
+    "topic": "CSS",
+    "pageNumber": 10
+  },
+  {
+    "id": 93,
+    "question": "What is an INDEX in SQL?",
+    "options": ["Index finger", "Data structure for faster retrieval", "List index", "Indexing data"],
+    "correctAnswer": "B",
+    "topic": "SQL",
+    "pageNumber": 10
+  },
+  {
+    "id": 94,
+    "question": "What is 'callback hell' in JavaScript?",
+    "options": ["Hell callbacks", "Deeply nested callbacks hard to read/maintain", "Callbacks failing", "Error in callbacks"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 10
+  },
+  {
+    "id": 95,
+    "question": "What is 'controlled component' in React?",
+    "options": ["Controlling components", "Component whose value is controlled by React state", "Component control", "Controlled input"],
+    "correctAnswer": "B",
+    "topic": "React",
+    "pageNumber": 10
+  },
+  {
+    "id": 96,
+    "question": "What does 'JSON' stand for?",
+    "options": ["Java Script Object Notation", "JavaScript Object Notation", "Java Serialized Objects", "JavaScript Oriented Notation"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 10
+  },
+  {
+    "id": 97,
+    "question": "What is interface segregation principle in OOP?",
+    "options": ["Splitting interfaces", "Classes shouldn't depend on interfaces they don't use", "Segregating code", "Interface splitting"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 10
+  },
+  {
+    "id": 98,
+    "question": "What is garbage collection in Java?",
+    "options": ["Collecting garbage", "Automatic memory cleanup removing unreferenced objects", "Collecting unused objects", "Deleting garbage"],
+    "correctAnswer": "B",
+    "topic": "Java",
+    "pageNumber": 10
+  },
+  {
+    "id": 99,
+    "question": "What is polymorphic behavior in OOP?",
+    "options": ["Many behaviors", "Different types behaving differently based on runtime type", "Various behaviors", "Multiple behavior types"],
+    "correctAnswer": "B",
+    "topic": "OOP",
+    "pageNumber": 10
+  },
+  {
+    "id": 100,
+    "question": "What is 'REST' API?",
+    "options": ["Relaxing API", "Representational State Transfer architectural style", "Resting API", "Request State Transfer"],
+    "correctAnswer": "B",
+    "topic": "JavaScript",
+    "pageNumber": 10
+  }
+]
